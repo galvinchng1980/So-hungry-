@@ -1,0 +1,7 @@
+{
+  "name": "MakanLah! SG Food Recommendations",
+  "description": "Discover the best local food in Singapore based on your location, budget, and cravings. A mobile-first guide for residents, office workers, and tourists.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
